@@ -1,139 +1,132 @@
+<!-- ==================== HERO BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,100:1E293B&height=220&section=header&text=Sadeepa%20Lakshan&fontSize=60&fontColor=FFFFFF&fontAlignY=42&desc=Graphic%20Designer%20%20%7C%20%20Web%20Developer%20%20%7C%20Tech%20Creator&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1E293B,100:0284C7&height=230&section=header&text=Sadeepa%20Lakshan&fontSize=54&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn&desc=Graphic%20Designer%20%20%E2%80%A2%20%20Web%20Developer%20%20%E2%80%A2%20%20Tech%20Creator&descAlignY=58&descSize=16" width="100%" alt="Sadeepa Lakshan Header Banner" />
+</div>
+
+<!-- ==================== TYPING SUBHEADER ==================== -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Designing+Clean+Visuals+%26+Brand+Identities;Building+Fast%2C+Responsive+Web+Experiences;Exploring+Python%2C+C%2B%2B%2C+C%23+%26+AI+Systems;Tech+Reviewer+%26+Creator+%40+Sadeepa+Tech" alt="Typing Animation" />
 </div>
 
 <br/>
 
+<!-- ==================== CONNECT NAVIGATION BAR ==================== -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Crafting+Visuals+%26+Code;Building+Modern+Web+Experiences;Exploring+Python%2C+C%2B%2B+%26+C%23;Blogger+%26+Tech+Reviewer+%40+Sadeepa+Tech" alt="Typing Animation" />
-</div>
-
-<br/>
-
----
-
-### 👨‍💻 About Me
-
-Hey, I'm **Sadeepa Lakshan** — a Graphic Designer, Web Developer, and Content Creator based in Sri Lanka.
-
-I specialize in creating clean visuals with **Adobe Creative Cloud** and building responsive websites using **HTML, CSS & JavaScript**.  
-I’m also skilled in **Python, C++, and C#**, and continuously exploring Artificial Intelligence.
-
-Besides coding and design, I’m a **Blogger** and **Tech Reviewer**.  
-I create content on my YouTube channel where I review tech products, share tutorials, and help people learn technology in a simple way.
-
-<br/>
-
-<div align="center">
-
+  <a href="https://sadeepatech.github.io/SADEEPA-TECH-landing-page/">
+    <img src="https://img.shields.io/badge/Website-1E293B?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Website" />
+  </a>
   <a href="https://www.linkedin.com/in/sadeepa-lakshan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="https://www.youtube.com/@sadeepatech">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://t.me/SADEEPA_TECH">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://whatsapp.com/channel/0029VbD0ZsEA2pLKPEYSQd2w">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+    <img src="https://img.shields.io/badge/YouTube-1E293B?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" />
   </a>
   <a href="https://slsadeepatec.blogspot.com/">
-    <img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
+    <img src="https://img.shields.io/badge/Blog-1E293B?style=for-the-badge&logo=blogger&logoColor=FF5722" alt="Blog" />
   </a>
-  <a href="https://sadeepatech.github.io/SADEEPA-TECH-landing-page/">
-    <img src="https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <a href="https://t.me/SADEEPA_TECH">
+    <img src="https://img.shields.io/badge/Telegram-1E293B?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" />
   </a>
-
+  <a href="https://whatsapp.com/channel/0029VbD0ZsEA2pLKPEYSQd2w">
+    <img src="https://img.shields.io/badge/WhatsApp-1E293B?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
+  </a>
 </div>
 
 <br/>
 
 ---
 
-### 🛠 Tech Stack
+### `01.` About Me
 
-<div align="center">
+I’m **Sadeepa Lakshan**, a multidisciplinary **Graphic Designer**, **Web Developer**, and **Tech Content Creator** based in Sri Lanka. I bridge visual design and clean engineering—crafting sharp brand aesthetics with **Adobe Creative Cloud** while building fast, responsive interfaces on the web.
 
-#### Web Development
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-#### Programming Languages
-<img src="https://skillicons.dev/icons?i=python,cpp,cs,js&theme=dark" />
-
-#### Design & Tools
-<img src="https://skillicons.dev/icons?i=ps,ai,pr,github,vscode&theme=dark" />
+- 🎨 **Design Craft:** Brand identity, visual storytelling, photo retouching, vector illustration, and video editing.
+- 💻 **Software & Web:** Responsive front-end development alongside software fundamentals in **Python**, **C++**, and **C#**.
+- 🤖 **Exploring Next:** Practical applications of **Artificial Intelligence** and modern developer workflows.
+- 🎥 **Sadeepa Tech:** Running a YouTube channel and tech blog dedicated to product reviews, tutorials, and making technology easy to learn.
 
 <br/>
 
-<img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
-<img src="https://img.shields.io/badge/Adobe_Creative_Cloud-DA1F26?style=for-the-badge&logo=adobe&logoColor=white" />
-<img src="https://img.shields.io/badge/Blogging-FF5722?style=for-the-badge&logo=blogger&logoColor=white" />
+---
 
+### `02.` Core Capabilities
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h4>🎨 Graphic &amp; Motion Design</h4>
+        <p>Creating cohesive visual identities, social creatives, vector illustrations, and polished video edits tailored for digital brands.</p>
+        <p><code>Photoshop</code> &nbsp; <code>Illustrator</code> &nbsp; <code>Premiere Pro</code></p>
+      </td>
+      <td width="50%" valign="top">
+        <h4>🌐 Web Development</h4>
+        <p>Building clean, lightweight, and mobile-first websites with semantic markup, modern layouts, and smooth interactivity.</p>
+        <p><code>HTML5</code> &nbsp; <code>CSS3</code> &nbsp; <code>JavaScript</code></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h4>⚙️ Programming &amp; AI</h4>
+        <p>Developing desktop and algorithmic solutions while continuously exploring Artificial Intelligence tools and workflows.</p>
+        <p><code>Python</code> &nbsp; <code>C++</code> &nbsp; <code>C#</code></p>
+      </td>
+      <td width="50%" valign="top">
+        <h4>🎙️ Tech Reviews &amp; Blogging</h4>
+        <p>Simplifying complex tech through hands-on product reviews, step-by-step video tutorials, and written guides at <b>Sadeepa Tech</b>.</p>
+        <p><code>YouTube</code> &nbsp; <code>Technical Writing</code> &nbsp; <code>Blogger</code></p>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
 
 ---
 
-### 🚀 What I Do
+### `03.` Tech Stack & Creative Suite
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%" valign="top">
-      <br/>
-      <img src="https://cdn-icons-png.flaticon.com/512/3159/3159310.png" width="48" />
-      <br/><br/>
-      <b>Graphic Design</b>
-      <br/><br/>
-      <p align="left">
-        Professional photo editing, branding, vector art, and video editing using Photoshop, Illustrator & Premiere Pro.
-      </p>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <br/>
-      <img src="https://cdn-icons-png.flaticon.com/512/1005/1005141.png" width="48" />
-      <br/><br/>
-      <b>Web Development</b>
-      <br/><br/>
-      <p align="left">
-        Creating clean, fast, and fully responsive websites using pure HTML, CSS, and JavaScript.
-      </p>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <br/>
-      <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" width="48" />
-      <br/><br/>
-      <b>Programming</b>
-      <br/><br/>
-      <p align="left">
-        Building applications and exploring AI using Python, C++, and C#.
-      </p>
-    </td>
-    <td align="center" width="25%" valign="top">
-      <br/>
-      <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" width="48" />
-      <br/><br/>
-      <b>Content Creation</b>
-      <br/><br/>
-      <p align="left">
-        Tech reviews, tutorials, and blogging to help people learn technology easily.
-      </p>
-    </td>
-  </tr>
-</table>
+  <table>
+    <tr>
+      <th align="center">Web Development</th>
+      <th align="center">Programming Languages</th>
+      <th align="center">Design &amp; Workspace</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <br/>
+        <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JS" />
+        <br/><br/>
+      </td>
+      <td align="center">
+        <br/>
+        <img src="https://skillicons.dev/icons?i=python,cpp,cs,js&theme=dark" alt="Python C++ C# JS" />
+        <br/><br/>
+      </td>
+      <td align="center">
+        <br/>
+        <img src="https://skillicons.dev/icons?i=ps,ai,pr,vscode,github&theme=dark" alt="Photoshop Illustrator Premiere Pro VS Code GitHub" />
+        <br/><br/>
+      </td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/Adobe_Creative_Cloud-1E293B?style=for-the-badge&logo=adobe&logoColor=FF0000" alt="Adobe Creative Cloud" />
+  <img src="https://img.shields.io/badge/Microsoft_Office-1E293B?style=for-the-badge&logo=microsoftoffice&logoColor=D83B01" alt="Microsoft Office" />
+  <img src="https://img.shields.io/badge/Tech_Blogging-1E293B?style=for-the-badge&logo=blogger&logoColor=FF5722" alt="Tech Blogging" />
 </div>
 
 <br/>
 
 ---
 
+<!-- ==================== FOOTER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=80&section=footer&text=Let's%20Build%20Something%20Great&fontSize=24&fontColor=FFFFFF&fontAlignY=55" width="100%" />
-  
+  <sub>Open to freelance design, web development collaborations, and tech partnerships.</sub>
   <br/><br/>
-  
-  <b>Made with 💙 by Sadeepa Lakshan</b><br/>
-  <sub>Open to collaborations & new opportunities</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,55:1E293B,100:0F172A&height=120&section=footer&text=Let%27s%20Build%20Something%20Great&fontSize=22&fontColor=F8FAFC&fontAlignY=68&animation=fadeIn" width="100%" alt="Footer Banner" />
+  <sub>Crafted with 💙 by <b>Sadeepa Lakshan</b></sub>
 </div>
