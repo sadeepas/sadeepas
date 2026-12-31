@@ -142,6 +142,22 @@ All daily coding challenges and core modules are organized into one clean reposi
 
 ---
 
+### `05.` Flagship Projects
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| [**ExcelFormatterStudio**](https://github.com/sadeepas/ExcelFormatterStudio) | `Python` `Tkinter` `openpyxl` | Windows desktop app to format raw Excel service reports into filtered IO/WO/PM sheets |
+| [**Project Phoenix — ESP32-C3 WiFi Car**](https://github.com/sadeepas/Project-Phoenix-ESP32-C3-2WD-WiFi-Car) | `C++` `ESP32-C3` `IoT` | Dual-wheel differential-drive WiFi car control system |
+| [**ALL-IN-ONE-TOOLS**](https://github.com/sadeepas/ALL-IN-ONE-TOOLS) | `HTML5` `CSS3` `JS` | Browser-compatible suite with 50+ everyday web utilities |
+| [**EduTrack Class Fee Manager**](https://github.com/sadeepas/EduTrack-Modern-Class-Fee-Manager) | `HTML5` `CSS3` `JS` | Client-side web app for managing student class fees & records |
+| [**Aegis Sentinel IoT Fire Control**](https://github.com/sadeepas/Aegis-Sentinel---IoT-Fire-Control-application-) | `ESP32` `Web Bluetooth` | Real-time web-based fire alarm monitoring dashboard |
+| [**SmartWater Pro**](https://github.com/sadeepas/SmartWater-Pro-water-supply-application-) | `ESP32` `IoT` `Web UI` | Automated plant watering & monitoring system |
+| [**GitHub Achievements Guide**](https://github.com/sadeepas/GitHub-Achievements-Complete-Guid) | `Markdown` | Complete reference guide to GitHub profile achievements & tiers |
+
+<br/>
+
+---
+
 <!-- ==================== FOOTER ==================== -->
 <div align="center">
   <sub>Open to freelance design, web development collaborations, and tech partnerships.</sub>
