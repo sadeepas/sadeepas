@@ -96,7 +96,7 @@ I’m **Sadeepa Lakshan**, a multidisciplinary **Graphic Designer**, **Web Devel
     <tr>
       <td align="center">
         <br/>
-        <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JS" />
+        <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark" alt="HTML CSS JS" />
         <br/><br/>
       </td>
       <td align="center">
@@ -118,6 +118,25 @@ I’m **Sadeepa Lakshan**, a multidisciplinary **Graphic Designer**, **Web Devel
   <img src="https://img.shields.io/badge/Microsoft_Office-1E293B?style=for-the-badge&logo=microsoftoffice&logoColor=D83B01" alt="Microsoft Office" />
   <img src="https://img.shields.io/badge/Tech_Blogging-1E293B?style=for-the-badge&logo=blogger&logoColor=FF5722" alt="Tech Blogging" />
 </div>
+
+<br/>
+
+---
+
+### `04.` Main Learning Repositories
+
+All daily coding challenges and core modules are organized into one clean repository per language:
+
+| Track | Repository | Focus |
+| --- | --- | --- |
+| **HTML5** | [01-html5-mastery-basic-to-advanced](https://github.com/sadeepas/01-html5-mastery-basic-to-advanced) | Semantic HTML, Forms, Canvas 2D, Accessibility |
+| **CSS3** | [02-modern-css3-core-to-advanced](https://github.com/sadeepas/02-modern-css3-core-to-advanced) | Flexbox, Grid, Animations, Glassmorphism |
+| **JavaScript** | [03-javascript-complete-guide](https://github.com/sadeepas/03-javascript-complete-guide) | ES6+, Async/Await, Array Pipelines, Kanban |
+| **TypeScript** | [11-typescript-complete-guide](https://github.com/sadeepas/11-typescript-complete-guide) | Utility Types, Discriminated Unions, Generics |
+| **Python** | [04-python-zero-to-mastery](https://github.com/sadeepas/04-python-zero-to-mastery) | Data Structures, Decorators, OOP |
+| **C++** | [05-cpp-modern-programming](https://github.com/sadeepas/05-cpp-modern-programming) | Modern C++17/20, Smart Pointers, RAII |
+| **C#** | [06-csharp-dotnet-essentials](https://github.com/sadeepas/06-csharp-dotnet-essentials) | C# 12 / .NET 8, LINQ, Async Pipelines |
+| **DSA (Python)** | [08-python-dsa-and-algorithms](https://github.com/sadeepas/08-python-dsa-and-algorithms) | Two-Pointers, DP, Hashing, Classic Algorithms |
 
 <br/>
 
